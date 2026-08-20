@@ -1,16 +1,147 @@
-# React + Vite
+# Netflix Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive Netflix-inspired streaming platform UI built with **React.js** and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+This project was created to practice modern React development, reusable components, responsive UI design, state management, and frontend project structure.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Netflix-inspired homepage
+* Responsive design for desktop, tablet, and mobile
+* Navigation bar
+* Hero/banner section
+* Trending movies section
+* "More Reasons to Join" section
+* Interactive FAQ accordion
+* Subscription/email section
+* Netflix-style footer
+* Reusable React components
+* Modern UI built with Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+* React.js
+* JavaScript
+* Tailwind CSS
+* Vite
+* React Hooks
+* React Router
+* HTML5
+* CSS3
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Project Structure
+
+```text
+src/
+├── assets/
+│   ├── trend1.webp
+│   ├── trend2.webp
+│   ├── trend3.webp
+│   ├── trend4.webp
+│   └── bannerbg.jpg
+│
+├── components/
+│   ├── Navbar.jsx
+│   
+│   ├── Trending.jsx
+│   ├── Reasons.jsx
+│   ├── Question.jsx
+│   ├── Subscription.jsx
+│   └── Footer.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Move into the project directory:
+
+```bash
+cd netflix-clone
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local development URL shown in your terminal.
+
+## React Concepts Used
+
+This project helped me practice:
+
+* Components
+* Props
+* `useState`
+* Event handling
+* Conditional rendering
+* `.map()`
+* Reusable components
+* Component-based architecture
+* Responsive design
+* Tailwind CSS utility classes
+* React Router
+
+## FAQ Functionality
+
+The FAQ section uses React's `useState` hook to control which question is currently open.
+
+```jsx
+const [open, setOpen] = useState(null)
+```
+
+Clicking a question updates the state and conditionally displays its answer.
+
+## Future Improvements
+
+* [ ] Add React Router movie detail pages
+* [ ] Add movie search
+* [ ] Add login and signup
+* [ ] Add authentication
+* [ ] Connect a movie API
+* [ ] Add movie categories
+* [ ] Add watchlist functionality
+* [ ] Add video playback
+* [ ] Add user profiles
+* [ ] Add backend integration
+* [ ] Deploy the application
+
+## Screenshots
+
+Add screenshots of your project here:
+
+```text
+screenshots/
+├── homepage.png
+├── trending.png
+├── faq.png
+└── footer.png
+```
+
+## Disclaimer
+
+This project is a **Netflix-inspired educational project** created for learning and portfolio purposes.
+
+Netflix is a trademark of Netflix, Inc. This project is not affiliated with or endorsed by Netflix.
+
+## Author
+
+**Mohammed Afzal**
+
+Built with React.js and Tailwind CSS.
